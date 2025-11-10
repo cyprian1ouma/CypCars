@@ -1,0 +1,309 @@
+/* TopNav Main Styles */
+.topnav {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    padding: 0.8rem 0;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .topnav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  /* Logo Section */
+  .logo-section .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+  }
+  
+  /* Contact Section */
+  .contact-section {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+  
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+  
+  .contact-item:hover {
+    color: #a8d8ff;
+  }
+  
+  .contact-icon {
+    font-size: 1rem;
+  }
+  
+  .login-text {
+    font-size: 0.8rem;
+    color: #a8d8ff;
+    font-style: italic;
+  }
+  
+  /* Social Section */
+  .social-section {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .social-icon {
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+  
+  .social-icon:hover {
+    color: #a8d8ff;
+  }
+  
+  /* Auth Section */
+  .auth-section .login-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+  }
+  
+  .auth-section .login-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-1px);
+  }
+  
+  .login-icon {
+    font-size: 1rem;
+  }
+  
+  /* Modal Styles */
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .modal-content {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    width: 90%;
+    max-width: 400px;
+    color: #333;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+  
+  .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .modal-header h2 {
+    margin: 0;
+    color: #2a5298;
+    font-size: 1.5rem;
+  }
+  
+  .close-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #666;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .close-btn:hover {
+    color: #333;
+  }
+  
+  /* Form Styles */
+  .login-form {
+    margin-bottom: 1.5rem;
+  }
+  
+  .form-group {
+    margin-bottom: 1rem;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: 500;
+  }
+  
+  .form-group input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box;
+  }
+  
+  .form-group input:focus {
+    outline: none;
+    border-color: #2a5298;
+    box-shadow: 0 0 0 2px rgba(42, 82, 152, 0.2);
+  }
+  
+  .submit-btn {
+    width: 100%;
+    background: #2a5298;
+    color: white;
+    border: none;
+    padding: 0.75rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .submit-btn:hover {
+    background: #1e3c72;
+  }
+  
+  /* Social Login Styles */
+  .social-login-section {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .social-login-section p {
+    color: #666;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .social-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+  }
+  
+  .social-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+  }
+  
+  .google-btn:hover {
+    background: #f8f9fa;
+    border-color: #db4437;
+  }
+  
+  .facebook-btn:hover {
+    background: #f8f9fa;
+    border-color: #4267B2;
+  }
+  
+  .social-btn-icon {
+    font-size: 1rem;
+  }
+  
+  /* Register Link */
+  .register-link {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+  }
+  
+  .register-link a {
+    color: #2a5298;
+    text-decoration: none;
+  }
+  
+  .register-link a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .topnav-container {
+      flex-direction: column;
+      gap: 0.8rem;
+      text-align: center;
+    }
+  
+    .contact-section {
+      justify-content: center;
+      gap: 1rem;
+    }
+  
+    .social-section {
+      justify-content: center;
+    }
+  
+    .modal-content {
+      margin: 1rem;
+      padding: 1.5rem;
+    }
+  
+    .social-buttons {
+      flex-direction: column;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .contact-section {
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+  
+    .contact-item {
+      font-size: 0.8rem;
+    }
+  
+    .login-text {
+      font-size: 0.7rem;
+    }
+  
+    .logo-section .logo {
+      font-size: 1.5rem;
+    }
+  }

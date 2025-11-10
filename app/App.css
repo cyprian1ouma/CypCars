@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .App {
+    text-align: center;
+    min-height: 100vh;
+  }
+  
+  .main-content {
+    padding: 2rem;
+    background: #f5f7fa;
+    min-height: calc(100vh - 80px);
+  }
+  
+  .main-content h1 {
+    color: #2a5298;
+    margin-bottom: 1rem;
+  }
+  
+  .main-content p {
+    color: #666;
+    font-size: 1.1rem;
+  }
+  
+  /* Ensure no ESLint errors */
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
