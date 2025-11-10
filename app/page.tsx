@@ -1,20 +1,19 @@
-import TopNav from './components/TopNav/TopNav';
-import Navbar from './components/Navbar/Navbar';
-import HeroSection from './components/HeroSection/HeroSection';
-import CarHire from './components/CarHire/CarHire';
-import CarRentalFQ from './Components/CarRentalFQ/CarRentalFQ';
+import TopNav from './Components/TopNav/TopNav';
+import Navbar from './Components/Navbar/Navbar';
+import HeroSection from './Components/HeroSection/HeroSection';
+import CarHire from './Components/CarHire/CarHire';
+import CarRentalFAQs from './Components/CarRentalFQ/CarRentalFQ';
 import Footer from './Components/Footer/Footer';
 
 export default function Home() {
   return (
-    <main>
+    <main className="relative">
       <TopNav />
       <Navbar />
       <HeroSection />
       <CarHire />
-      <CarRentalFQ />
+      <CarRentalFAQs />
       <Footer />
-      
     </main>
-  )
+  );
 }
